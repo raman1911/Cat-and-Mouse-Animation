@@ -13,12 +13,10 @@ A short animated story: a mouse teases a cat, the cat walks over, and they becom
 
 JavaScript, p5.js and p5.play
 
-## Run Locally
-
-Open the folder in Visual Studio Code, right-click `index.html` and select **Open with Live Server**.
-
 ## What I Learned
 
 - Loading pictures and animations
 - Moving a sprite with velocity
 - Changing animations with an `if` condition
+
+Live Demo: https://raman1911.github.io/Cat-and-Mouse-Animation
